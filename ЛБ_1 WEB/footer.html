@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Footer — підвал сторінки</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        /* Основний футер */
+        .footer {
+            position: relative;
+            width: 94%;
+            min-height: 220px;
+            margin: 450px auto 5px;
+            padding: 25px 5% 15px;
+            background-color: #1000ff;
+            color: white;
+            font-size: 10px;
+        }
+
+        /* Верхня частина футера */
+        .footer-top {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            gap: 25px;
+            min-height: 110px;
+        }
+
+        /* Логотип */
+        .logo {
+            width: 25%;
+        }
+
+        .logo h2 {
+            margin: 0 0 3px;
+            font-size: 18px;
+            font-weight: normal;
+        }
+
+        .logo p {
+            margin: 0;
+            font-size: 10px;
+        }
+
+        /* Блоки меню */
+        .menu {
+            width: 22%;
+        }
+
+        .menu h3 {
+            margin: 0 0 8px;
+            font-size: 9px;
+            font-weight: normal;
+        }
+
+        .menu a {
+            display: block;
+            margin-bottom: 5px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .menu a:hover {
+            text-decoration: underline;
+        }
+
+        /* Форма підписки */
+        .subscribe {
+            width: 27%;
+        }
+
+        .subscribe p {
+            margin: 0 0 10px;
+            line-height: 1.3;
+        }
+
+        .subscribe input {
+            width: 100%;
+            max-width: 200px;
+            padding: 8px 10px;
+            border: 1px solid white;
+            border-radius: 20px;
+            background: transparent;
+            color: white;
+            outline: none;
+        }
+
+        .subscribe input::placeholder {
+            color: white;
+            font-size: 9px;
+        }
+
+        .subscribe button {
+            display: block;
+            margin-top: 5px;
+            padding: 6px 13px;
+            border: none;
+            border-radius: 20px;
+            background: #eeeeee;
+            color: #333333;
+            font-size: 9px;
+            cursor: pointer;
+        }
+
+        /* Роздільна лінія */
+        .footer-line {
+            position: relative;
+            width: 100%;
+            border: none;
+            border-top: 1px solid #aaaaaa;
+            margin: 0 0 25px;
+        }
+
+        /* Нижня частина футера */
+        .footer-bottom {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+        }
+
+        /* Нижнє меню */
+        .bottom-menu a {
+            margin-right: 12px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .copyright {
+            margin-top: 8px;
+            font-size: 9px;
+        }
+
+        /* Іконки соціальних мереж */
+        .socials {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+        }
+
+        .socials a {
+            color: white;
+            font-size: 13px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .socials a:hover {
+            color: #cccccc;
+        }
+
+        /* Відображення на телефоні */
+        @media (max-width: 650px) {
+            .footer {
+                margin-top: 100px;
+                padding: 25px 6%;
+            }
+
+            .footer-top {
+                flex-wrap: wrap;
+                gap: 25px;
+            }
+
+            .logo,
+            .menu,
+            .subscribe {
+                width: 45%;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .bottom-menu a {
+                display: inline-block;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="logo">
+                <h2>LOGO</h2>
+                <p>SOLOGAN COMPANY</p>
+            </div>
+
+            <nav class="menu">
+                <h3>WEBLY THEMES</h3>
+                <a href="#">PRE-SALE FAQS</a>
+                <a href="#">SUBMIT A TICKET</a>
+            </nav>
+
+            <nav class="menu">
+                <h3>SERVICES</h3>
+                <a href="#">THEME TWEAK</a>
+            </nav>
+
+            <div class="subscribe">
+                <p>
+                    Subscribe to our email list and we'll
+                    keep you informed of new Webly theme
+                    releases, updates, exclusive deals
+                    and Webly tutorials.
+                </p>
+
+                <form action="#" method="get">
+                    <input
+                        type="email"
+                        placeholder="YOUR EMAIL"
+                        aria-label="Your email"
+                        required
+                    >
+                    <button type="submit">SUBMIT</button>
+                </form>
+            </div>
+
+        </div>
+
+        <hr class="footer-line">
+
+        <div class="footer-bottom">
+
+            <div>
+                <nav class="bottom-menu">
+                    <a href="#">HOME</a>
+                    <a href="#">FEATURES</a>
+                    <a href="#">PAGE LAYOUTS</a>
+                    <a href="#">PAGES</a>
+                    <a href="#">STORE</a>
+                </nav>
+
+                <p class="copyright">
+                    ©Copyright All rights reserved.
+                </p>
+            </div>
+
+            <div class="socials">
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="Twitter">♥</a>
+                <a href="#" aria-label="Wi-Fi">⌁</a>
+                <a href="#" aria-label="Google Plus">G+</a>
+                <a href="#" aria-label="Flickr">••</a>
+                <a href="#" aria-label="LinkedIn">in</a>
+                <a href="#" aria-label="Pinterest">p</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

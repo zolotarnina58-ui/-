@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Реєстраційна форма</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            font-size: 14px;
+        }
+
+        form {
+            width: 420px;
+            margin: 20px auto;
+            padding: 10px;
+            background-color: #e5e5e8;
+            border: 2px solid #999999;
+        }
+
+        form > div {
+            display: flex;
+            align-items: center;
+            margin-bottom: 5px;
+        }
+
+        label {
+            display: inline-block;
+            width: 175px;
+            padding-right: 5px;
+            text-align: right;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        input[type="email"],
+        input[type="password"],
+        input[type="text"] {
+            width: 220px;
+            height: 27px;
+            padding: 3px;
+            box-sizing: border-box;
+            border: 2px solid;
+            font-family: "Times New Roman", serif;
+        }
+
+        input[type="email"],
+        input[placeholder="Name"],
+        input[placeholder="Surname"] {
+            background-color: #f4f5b7;
+            border-color: #c9d500;
+        }
+
+        input[type="password"] {
+            background-color: #f8d9f2;
+            border-color: #e64cc9;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin: 2px 3px 2px 0;
+        }
+
+        form > div:nth-of-type(6) {
+            margin-top: 12px;
+            margin-bottom: 8px;
+        }
+
+        select {
+            width: 220px;
+            height: 35px;
+            padding: 5px;
+            border: 2px solid #6655ff;
+            background-color: #c9c5fa;
+            font-family: "Times New Roman", serif;
+        }
+
+        textarea {
+            width: 220px;
+            height: 93px;
+            padding: 4px;
+            box-sizing: border-box;
+            border: 2px solid #00b900;
+            background-color: #c7f5c7;
+            resize: both;
+        }
+
+        form > div:has(textarea) {
+            margin-top: 3px;
+            margin-bottom: 5px;
+        }
+
+        form > div:has(input[type="checkbox"]) {
+            margin-bottom: 0;
+        }
+
+        form > div:has(input[type="checkbox"]) label {
+            width: 175px;
+        }
+
+        form > div:has(input[type="checkbox"]) span {
+            display: inline-block;
+            width: 220px;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 2px 5px;
+            border: 1px solid #aaaaaa;
+            cursor: pointer;
+            font-family: "Times New Roman", serif;
+        }
+
+        input[type="submit"] {
+            background-color: #9ce59c;
+        }
+
+        input[type="reset"] {
+            background-color: #f5a3a3;
+        }
+
+        form > div:has(input[type="submit"]) {
+            margin-left: 175px;
+        }
+    </style>
+</head>
+
+<body>
+
+<form action="#" method="post">
+
+    <div>
+        <label for="email">E-mail:</label>
+        <input type="email" name="email"
+               placeholder="Your E-mail" required>
+    </div>
+
+    <div>
+        <label for="password">Пароль:</label>
+        <input type="password" name="password"
+               placeholder="Password" required>
+    </div>
+
+    <div>
+        <label for="repeat">Повторіть пароль:</label>
+        <input type="password" name="repeat"
+               placeholder="Repeat password" required>
+    </div>
+
+    <div>
+        <label for="name">Ім'я:</label>
+        <input type="text" name="name"
+               placeholder="Name" required>
+    </div>
+
+    <div>
+        <label for="surname">Прізвище:</label>
+        <input type="text" name="surname"
+               placeholder="Surname" required>
+    </div>
+
+    <div>
+        <label>стать:</label>
+        <span>
+            <input type="radio" name="gender" value="male">чоловіча
+            <input type="radio" name="gender" value="female">жіноча
+        </span>
+    </div>
+
+    <div>
+        <label for="city">Місто:</label>
+        <select name="city">
+            <option>Житомир</option>
+            <option>Київ</option>
+            <option>Львів</option>
+            <option>Ужгород</option>
+            <option>Одеса</option>
+            <option>Харків</option>
+        </select>
+    </div>
+
+    <div>
+        <label for="about">Про себе:</label>
+        <textarea name="about"></textarea>
+    </div>
+
+    <div>
+        <label>Погодження:</label>
+        <span>
+            <input type="checkbox" name="newsletter">
+            Отримувати розсилку з сайту<br>
+
+            <input type="checkbox" name="rules" required>
+            Погоджуюсь з правилами сайту<br>
+
+            <input type="checkbox" name="profile">
+            Приховати профіль на сайті
+        </span>
+    </div>
+
+    <div>
+        <label></label>
+        <span>
+            <input type="submit" value="Зареєструватися">
+            <input type="reset" value="Reset">
+        </span>
+    </div>
+
+</form>
+
+</body>
+</html>

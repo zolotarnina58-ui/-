@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Меню навігації</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .menu {
+            background-color: #333;
+            list-style: none;
+            padding: 0;
+            margin: 50px auto;
+            width: 800px;
+            display: flex;
+        }
+
+        .menu li {
+            position: relative;
+        }
+
+        .menu li a {
+            display: block;
+            padding: 18px 25px;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .menu > li:hover > a {
+            background-color: #3498db;
+        }
+
+        .menu li ul {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #3498db;
+            list-style: none;
+            padding: 0;
+            min-width: 170px;
+            z-index: 10;
+        }
+
+        .menu li:hover > ul {
+            display: block;
+        }
+
+        .menu li ul li a:hover {
+            background-color: #21618c;
+        }
+
+        .menu li ul li ul {
+            top: 0;
+            left: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+<ul class="menu">
+    <li><a href="#">ГОЛОВНА</a></li>
+
+    <li>
+        <a href="#">ВСІ ПРОДУКТИ</a>
+        <ul>
+            <li><a href="#">Продукти кат. 1 +</a>
+                <ul>
+                    <li><a href="#">Назва 1</a></li>
+                    <li><a href="#">Назва 2</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#">Продукти кат. 2 +</a>
+                <ul>
+                    <li><a href="#">Назва 3</a></li>
+                    <li><a href="#">Назва 4</a></li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+
+    <li><a href="#">ПРО НАС</a></li>
+    <li><a href="#">КОНТАКТИ</a></li>
+</ul>
+
+</body>
+</html>
